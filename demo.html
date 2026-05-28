@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<style>
+
+select{
+
+  width:100%;
+  height:60px;
+
+  background:#000;
+  color:#fff;
+
+  border:1px solid #333;
+
+  padding:10px;
+
+  font-size:18px;
+
+  margin-bottom:20px;
+
+  border-radius:10px;
+
+}
+
+</style>
+
+</head>
+
+<body style="background:black; padding:40px;">
+
+<select id="center">
+
+  <option value="">Select Center</option>
+
+  <option value="1">Sector 34</option>
+
+  <option value="2">Sector 17</option>
+
+  <option value="3">Mohali</option>
+
+</select>
+
+
+<select id="course">
+
+  <option value="">Select Course</option>
+
+</select>
+
+
+<script>
+
+const courses = {
+
+  1: [
+
+    {
+      id:101,
+      name:"Graphic Design"
+    },
+
+    {
+      id:102,
+      name:"UI UX"
+    }
+
+  ],
+
+  2: [
+
+    {
+      id:201,
+      name:"Animation"
+    },
+
+    {
+      id:202,
+      name:"VFX"
+    }
+
+  ],
+
+  3: [
+
+    {
+      id:301,
+      name:"Web Design"
+    },
+
+    {
+      id:302,
+      name:"Marketing"
+    }
+
+  ]
+
+};
+
+
+document
+.getElementById("center")
+.onchange = function(){
+
+  let courseDropdown =
+    document.getElementById("course");
+
+  courseDropdown.innerHTML =
+    '<option value="">Select Course</option>';
+
+  let selectedCourses =
+    courses[this.value];
+
+  if(!selectedCourses) return;
+
+
+  selectedCourses.forEach(function(course){
+
+    courseDropdown.innerHTML += `
+
+      <option value="${course.id}">
+        ${course.name}
+      </option>
+
+    `;
+
+  });
+
+};
+
+</script>
+
+</body>
+</html>

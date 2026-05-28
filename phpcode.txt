@@ -1,0 +1,92 @@
+<?php
+
+header("Content-Type: application/json");
+
+
+
+// JSON receive
+$json = file_get_contents("php://input");
+
+$data = json_decode($json, true);
+
+// DEBUG
+if (!$data) {
+
+    echo json_encode([
+        "status" => false,
+        "message" => "No data received",
+        "raw" => $json
+    ]);
+
+    exit;
+}
+
+$api_url = "https://nonprod-uat.aptrack.asia/aptrack-api-uat/api/crm/save-student-enquiry-rootle";
+
+
+if($data['sel'] == 1439){
+    $c = "hi"
+}
+
+$request_body = [
+
+    "I_Brand_ID" => 104,
+
+    "S_First_Name" => $data['first_name'] ?? "",
+
+    "S_Last_Name" => "",
+
+    "S_Email_ID" => $data['email'] ?? "",
+
+    "S_Mobile_No" => $data['mobile'] ?? "",
+
+    "S_Phone_No" => "",
+
+    "I_CourseEnquiryMaster_ID" => 741,
+
+    "I_Pref_State_ID" => 171,
+
+    "I_City_ID" => 401,
+
+    "I_Pref_Center_ID" => $c,
+
+    "S_P_Source" => "Center",
+
+    "S_S_Source" => "CL-1002317"
+
+];
+console.log("php file");
+
+$headers = [
+
+    "X-Username: SUPER_LEAP",
+    "X-Auth-Key: QThgeitByaNkGllKeZYzBPNo2eHDshOw",
+    "Content-Type: application/json"
+];
+
+$ch = curl_init();
+
+curl_setopt($ch, CURLOPT_URL, $api_url);
+curl_setopt($ch, CURLOPT_POST, true);
+curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode($request_body));
+curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
+
+$response = curl_exec($ch);
+
+$error = curl_error($ch);
+
+curl_close($ch);
+
+if ($error) {
+
+    echo json_encode([
+        "status" => false,
+        "message" => $error
+    ]);
+
+} else {
+
+    echo $response;
+}
+?>

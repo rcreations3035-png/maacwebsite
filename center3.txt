@@ -1,0 +1,80 @@
+{
+    "centre_details": {
+        "_id": "6a1790170ebffa1c7165ae72",
+        "brand_id": 104,
+        "display_brand_id": 104,
+        "centre_id": 682,
+        "centre_name": "MOHALI-AIRPORT ROAD",
+        "centre_display_name": "MOHALI-AIRPORT ROAD",
+        "centre_address1": "VICTORY TOWER, 1st FLOOR, PM6V+J95, PHASE 8B, ",
+        "centre_address2": "INDUSTRIAL AREA, SECTOR 74 SAHIBZADA AJIT NAGAR,, S.A.S. Nagar (Mohali)",
+        "centre_head_name": "Manish Kumar",
+        "centre_contact_no": "7303658358/-/-",
+        "sap_code": "1003842",
+        "country_id": 1,
+        "country_name": "INDIA",
+        "state_id": 165,
+        "state_name": "PUNJAB",
+        "city_id": 2791,
+        "city_name": "S.A.S. Nagar (Mohali)",
+        "pincode": "140307",
+        "lms_centre_status": "Y",
+        "latitude": 30.6193263,
+        "longitude": 76.79135579999999,
+        "email_id": "varunr_bp@maacmail.com",
+        "flag": 1,
+        "status": 1,
+        "created_at": "2026-05-28T00:45:11.886Z",
+        "updated_at": "2026-05-28T00:45:11.886Z",
+        "location": {
+            "type": "Point",
+            "coordinates": [
+                76.79135579999999,
+                30.6193263
+            ],
+            "_id": "6a1790170ebffa1c7165ae73"
+        },
+        "__v": 0,
+        "courses": [
+            {
+                "course_id": 324,
+                "course_name": "VFX"
+            },
+            {
+                "course_id": 391,
+                "course_name": "Broadcast"
+            },
+            {
+                "course_id": 632,
+                "course_name": "AVGC"
+            },
+            {
+                "course_id": 734,
+                "course_name": "Short Term Courses"
+            },
+            {
+                "course_id": 741,
+                "course_name": "Gaming and ID"
+            },
+            {
+                "course_id": 445,
+                "course_name": "3D Animation"
+            },
+            {
+                "course_id": 652,
+                "course_name": "Film Making"
+            },
+            {
+                "course_id": 740,
+                "course_name": "Digital Content Creation"
+            },
+            {
+                "course_id": 742,
+                "course_name": "GEN AI"
+            }
+        ]
+    },
+    "page_name": "Centre Details",
+    "success": true,
+    "message": "Success"
+}

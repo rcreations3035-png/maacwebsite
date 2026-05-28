@@ -1,0 +1,72 @@
+{
+    "centre_details": {
+        "_id": "6a1790170ebffa1c7165ae30",
+        "brand_id": 104,
+        "display_brand_id": 104,
+        "centre_id": 1439,
+        "centre_name": "CHANDIGARH TRICITY-SECTOR 34 A",
+        "centre_display_name": "CHANDIGARH TRICITY-SECTOR 34 A",
+        "centre_address1": "SECTOR-34A, S.C.O. 26-27",
+        "centre_address2": "3RD FLOOR, NEXT TO PASSPORT OFFICE, CHANDIGARH",
+        "centre_head_name": "Manish Kumar",
+        "centre_contact_no": "7814502266",
+        "sap_code": "1001828",
+        "country_id": 1,
+        "country_name": "INDIA",
+        "state_id": 171,
+        "state_name": "CHANDIGARH",
+        "city_id": 401,
+        "city_name": "CHANDIGARH",
+        "pincode": "160022",
+        "lms_centre_status": "P",
+        "latitude": null,
+        "longitude": null,
+        "email_id": "varunr_bp@maacmail.com",
+        "flag": 1,
+        "status": 1,
+        "created_at": "2026-05-28T00:45:11.886Z",
+        "updated_at": "2026-05-28T00:45:11.886Z",
+        "__v": 0,
+        "courses": [
+            {
+                "course_id": 445,
+                "course_name": "3D Animation"
+            },
+            {
+                "course_id": 652,
+                "course_name": "Film Making"
+            },
+            {
+                "course_id": 740,
+                "course_name": "Digital Content Creation"
+            },
+            {
+                "course_id": 742,
+                "course_name": "GEN AI"
+            },
+            {
+                "course_id": 324,
+                "course_name": "VFX"
+            },
+            {
+                "course_id": 391,
+                "course_name": "Broadcast"
+            },
+            {
+                "course_id": 632,
+                "course_name": "AVGC"
+            },
+            {
+                "course_id": 734,
+                "course_name": "Short Term Courses"
+            },
+            {
+                "course_id": 741,
+                "course_name": "Gaming and ID"
+            }
+        ]
+    },
+    "page_name": "Centre Details",
+    "success": true,
+    "message": "Success"
+}

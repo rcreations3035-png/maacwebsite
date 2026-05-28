@@ -1,0 +1,72 @@
+{
+    "centre_details": {
+        "_id": "6a1790170ebffa1c7165ae6f",
+        "brand_id": 104,
+        "display_brand_id": 104,
+        "centre_id": 403,
+        "centre_name": "CHANDIGARH TRICITY-SECTOR 17 D",
+        "centre_display_name": "CHANDIGARH TRICITY-SECTOR 17 D",
+        "centre_address1": "76-77-78-79 2ND FLOOR, ABOVE DEEPAK RADIO,",
+        "centre_address2": "NEAR MAIN FOUNTAIN, SECTOR 17 D,, CHANDIGARH",
+        "centre_head_name": "Manish  kumar ",
+        "centre_contact_no": "7696007577",
+        "sap_code": "1002317",
+        "country_id": 1,
+        "country_name": "INDIA",
+        "state_id": 171,
+        "state_name": "CHANDIGARH",
+        "city_id": 401,
+        "city_name": "CHANDIGARH",
+        "pincode": "160017",
+        "lms_centre_status": "Y",
+        "latitude": null,
+        "longitude": null,
+        "email_id": "varunr_bp@maacmail.com",
+        "flag": 1,
+        "status": 1,
+        "created_at": "2026-05-28T00:45:11.886Z",
+        "updated_at": "2026-05-28T00:45:11.886Z",
+        "__v": 0,
+        "courses": [
+            {
+                "course_id": 324,
+                "course_name": "VFX"
+            },
+            {
+                "course_id": 391,
+                "course_name": "Broadcast"
+            },
+            {
+                "course_id": 632,
+                "course_name": "AVGC"
+            },
+            {
+                "course_id": 734,
+                "course_name": "Short Term Courses"
+            },
+            {
+                "course_id": 741,
+                "course_name": "Gaming and ID"
+            },
+            {
+                "course_id": 445,
+                "course_name": "3D Animation"
+            },
+            {
+                "course_id": 652,
+                "course_name": "Film Making"
+            },
+            {
+                "course_id": 740,
+                "course_name": "Digital Content Creation"
+            },
+            {
+                "course_id": 742,
+                "course_name": "GEN AI"
+            }
+        ]
+    },
+    "page_name": "Centre Details",
+    "success": true,
+    "message": "Success"
+}
